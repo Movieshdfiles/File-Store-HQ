@@ -31,7 +31,7 @@ id_pattern = re.compile(r'^.\d+$')
 SESSION = environ.get('SESSION', 'TechVJBot')
 API_ID = int(environ.get('API_ID', '21757905'))
 API_HASH = environ.get('API_HASH', '5631e91f55477ccbe38e373643dd11ae')
-BOT_TOKEN = environ.get('BOT_TOKEN', "5631e91f55477ccbe38e373643dd11ae")
+BOT_TOKEN = environ.get('BOT_TOKEN', "8524551620:AAG3udoB72RypbfLx3CGc7o6KSoRZw9-qko")
 
 
 # This Pictures Is For Start Message Picture, You Can Add Multiple By Giving One Space Between Each.
