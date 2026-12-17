@@ -29,9 +29,9 @@ id_pattern = re.compile(r'^.\d+$')
 
 # Bot information
 SESSION = environ.get('SESSION', 'TechVJBot')
-API_ID = int(environ.get('API_ID', ''))
-API_HASH = environ.get('API_HASH', '')
-BOT_TOKEN = environ.get('BOT_TOKEN', "")
+API_ID = int(environ.get('API_ID', '21757905'))
+API_HASH = environ.get('API_HASH', '5631e91f55477ccbe38e373643dd11ae')
+BOT_TOKEN = environ.get('BOT_TOKEN', "5631e91f55477ccbe38e373643dd11ae")
 
 
 # This Pictures Is For Start Message Picture, You Can Add Multiple By Giving One Space Between Each.
@@ -39,33 +39,33 @@ START_PICTURES = (environ.get('START_PICTURES', 'https://i.ibb.co/dJ0gpJf1/photo
 
 
 # Admins & Users
-ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '').split()] # For Multiple Id Use One Space Between Each.
+ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '2057229350').split()] # For Multiple Id Use One Space Between Each.
 # The owner can use /panel. Empty = the first admin.
 OWNER_ID = int(environ.get('OWNER_ID') or ADMINS[0])
 if OWNER_ID not in ADMINS:
     ADMINS.append(OWNER_ID)
-auth_users = [int(user) if id_pattern.search(user) else user for user in environ.get('AUTH_USERS', '').split()]  # For Multiple Id Use One Space Between Each.
+auth_users = [int(user) if id_pattern.search(user) else user for user in environ.get('AUTH_USERS', '2057229350').split()]  # For Multiple Id Use One Space Between Each.
 AUTH_USERS = (auth_users + ADMINS) if auth_users else []
 
 # This Channel Is For When User Start Your Bot Then Bot Send That User Name And Id In This Log Channel, Same For Group Also.
-LOG_CHANNEL = int(environ.get('LOG_CHANNEL', ''))
+LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1002633593906'))
 
 # This Is File Channel Where You Upload Your File Then Bot Automatically Save It In Database 
-FILE_CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('FILE_CHANNELS', '').split()]  # For Multiple Id Use One Space Between Each.
+FILE_CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('FILE_CHANNELS', '-1003624904587').split()]  # For Multiple Id Use One Space Between Each.
 
 # This Is Your Bot Support Group Id , Here Bot Will Not Give File Because This Is Support Group.
-support_chat_id = environ.get('SUPPORT_CHAT_ID', '')
+support_chat_id = environ.get('SUPPORT_CHAT_ID', '8865443983')
 SUPPORT_CHAT_ID = int(support_chat_id) if support_chat_id and id_pattern.search(support_chat_id) else None
 
 # This Channel Is For /batch command file store.
-FILE_STORE_CHANNEL = [int(ch) for ch in (environ.get('FILE_STORE_CHANNEL', '')).split()]  # For Multiple Id Use One Space Between Each.
+FILE_STORE_CHANNEL = [int(ch) for ch in (environ.get('FILE_STORE_CHANNEL', '-1003624904587')).split()]  # For Multiple Id Use One Space Between Each.
 
 # This Channel Is For Delete Index File, Forward Your File In This Channel Which You Want To Delete Then Bot Automatically Delete That File From Database.
 DELETE_CHANNELS = [int(dch) if id_pattern.search(dch) else dch for dch in environ.get('DELETE_CHANNELS', '0').split()]  # For Multiple Id Use One Space Between Each.
 
 
 # MongoDB information
-DATABASE_NAME = environ.get('DATABASE_NAME', "techvjclonefilterbot")
+DATABASE_NAME = environ.get('DATABASE_NAME', "Cluster0")
 COLLECTION_NAME = environ.get('COLLECTION_NAME', 'vjcollection')
 
 # New data moves on to the next database once the current one has used this many MB (MongoDB free tier = 512 MB).
@@ -93,16 +93,16 @@ PAYMENT_TEXT = environ.get('PAYMENT_TEXT', """<b>💎 PREMIUM PLANS</b>
 
 
 # Clone Information : If Clone Mode Is True Then Bot Clone Other Bots.
-CLONE_MODE = _flag('CLONE_MODE', False) # Set True or False
-PUBLIC_FILE_CHANNEL = environ.get('PUBLIC_FILE_CHANNEL', '') # Public Channel Username Without @ or without https://t.me/ and only the MAIN bot must be admin (clone bots need not be).
+CLONE_MODE = _flag('CLONE_MODE', True) # Set True or False
+PUBLIC_FILE_CHANNEL = environ.get('PUBLIC_FILE_CHANNEL', '-1003624904587') # Public Channel Username Without @ or without https://t.me/ and only the MAIN bot must be admin (clone bots need not be).
 
 
 # Links
 FILE_PREFIX = environ.get('FILE_PREFIX', '')
-GROUP_LINK = environ.get('GROUP_LINK', 'https://t.me/vj_bot_disscussion')
-UPDATES_CHANNEL_LINK = environ.get('UPDATES_CHANNEL_LINK', 'https://t.me/vj_bots')
-SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'vj_bot_disscussion') # Support Chat Link Without https:// or @
-OWNER_LINK = environ.get('OWNER_LINK', 'https://t.me/kingvj01')
+GROUP_LINK = environ.get('GROUP_LINK', 'https://t.me/Moviesda_search_group_HD')
+UPDATES_CHANNEL_LINK = environ.get('UPDATES_CHANNEL_LINK', 'https://t.me/+-quOgWE6rx01NWE1')
+SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/+BZC7rsxopU85MzBl') # Support Chat Link Without https:// or @
+OWNER_LINK = environ.get('OWNER_LINK', 'https://t.me/Blackrover03')
 
 # True Or False
 AI_SPELL_CHECK = _flag('AI_SPELL_CHECK', False)
@@ -124,10 +124,10 @@ USE_CAPTION_FILTER = _flag('USE_CAPTION_FILTER', False)
 
 
 # Token Verification Info :
-VERIFY = _flag('VERIFY', False)
-VERIFY_SHORTLINK_URL = environ.get('VERIFY_SHORTLINK_URL', '')
-VERIFY_SHORTLINK_API = environ.get('VERIFY_SHORTLINK_API', '')
-VERIFY_TUTORIAL = environ.get('VERIFY_TUTORIAL', '')
+VERIFY = _flag('VERIFY', True)
+VERIFY_SHORTLINK_URL = environ.get('VERIFY_SHORTLINK_URL', 'arolinks.com')
+VERIFY_SHORTLINK_API = environ.get('VERIFY_SHORTLINK_API', '6d26f83c2a0277380a91c8c2a9c6ea67bcdec0a6')
+VERIFY_TUTORIAL = environ.get('VERIFY_TUTORIAL', 'https://t.me/how_to_download_moviesda/75')
 
 # How long one verification lasts: 30min, 10hour, 1day ...
 def _duration(name, default):
@@ -142,10 +142,10 @@ VERIFY_TIME = _duration('VERIFY_TIME', '24hour')  # in seconds
 
 
 # Shortlink Info
-SHORTLINK_MODE = _flag('SHORTLINK_MODE', False) # Set True Or False
-SHORTLINK_URL = environ.get('SHORTLINK_URL', '')
-SHORTLINK_API = environ.get('SHORTLINK_API', '')
-SHORTLINK_TUTORIAL = environ.get('SHORTLINK_TUTORIAL', '') # How Open Shortner Link Video Link , Channel Link Where You Upload Your Video.
+SHORTLINK_MODE = _flag('SHORTLINK_MODE', True) # Set True Or False
+SHORTLINK_URL = environ.get('SHORTLINK_URL', 'arolinks.com')
+SHORTLINK_API = environ.get('SHORTLINK_API', '6d26f83c2a0277380a91c8c2a9c6ea67bcdec0a6')
+SHORTLINK_TUTORIAL = environ.get('SHORTLINK_TUTORIAL', 'https://t.me/how_to_download_moviesda/75') # How Open Shortner Link Video Link , Channel Link Where You Upload Your Video.
 
 
 # Others
@@ -172,7 +172,7 @@ QUALITIES = ["360p", "480p", "720p", "1080p", "1440p", "2160p"]
 
 
 # Online Stream and Download
-STREAM_MODE = environ.get('STREAM_MODE', 'False').strip().lower() in ('true', '1', 'yes', 'on', 'y') # Set True or False
+STREAM_MODE = environ.get('STREAM_MODE', 'True').strip().lower() in ('true', '1', 'yes', 'on', 'y') # Set True or False
 
 # If Stream Mode Is True Then Fill All Required Variable, If False Then Don't Fill.
 SLEEP_THRESHOLD = int(environ.get('SLEEP_THRESHOLD', '60'))
@@ -192,11 +192,11 @@ if STREAM_URL:
 
 
 # Rename Info : If True Then Bot Rename File Else Not
-RENAME_MODE = _flag('RENAME_MODE', False) # Set True or False
+RENAME_MODE = _flag('RENAME_MODE', True) # Set True or False
 
 
 # Auto Approve Info : If True Then Bot Approve New Upcoming Join Request Else Not
-AUTO_APPROVE_MODE = _flag('AUTO_APPROVE_MODE', False) # Set True or False
+AUTO_APPROVE_MODE = _flag('AUTO_APPROVE_MODE', True) # Set True or False
 
 
 # Start Command Reactions
