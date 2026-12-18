@@ -152,8 +152,16 @@ Did you mean one of these? 👇"""
 👤 <b>Name</b> ›  {}
 💬 <b>Message</b> ›  {}</blockquote>"""
 
-    CAPTION = """<b>📁 {file_name}</b>
-💾 <code>{file_size}</code>"""
+    CAPTION = <b><a href="https://t.me/Moviesda_LinkZz"><b>🎬{file_name}</b></a>
+    
+<b><b>╭━━━〔 ✨ ᴊᴏɪɴ ᴜs ✨ 〕━━━╮</b>
+<b>┃</b> 🌟 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a>
+<b>┃</b> 🛡 <a href="https://t.me/+NIiMi0e1p6FmYjM1">@Moviesda_Backup_Office</a>
+<b>┃</b> 🍿 <a href="https://t.me/+o_w2Dp2FdcE5YmRl">@DailyMovieUpdate</a>
+<b>┃</b> 🔎 <a href="https://t.me/Moviesda_search_group_HD">@Movie Requests Group</a>
+<b>╰━━━〔 💫 ᴊᴏɪɴ ᴜs 💫 〕━━━╯</b></b>
+
+<b>🚀 Join Now ➜ <a href="https://t.me/Moviesda_LinkZz">Moviesda_LinkZz</a> ❤️</b></b>"""
 
     TMDB_TEMPLATE_TXT = """<b>🔎 Results for {qurey}</b>
 
