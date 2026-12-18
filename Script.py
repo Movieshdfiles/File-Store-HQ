@@ -152,7 +152,7 @@ Did you mean one of these? 👇"""
 👤 <b>Name</b> ›  {}
 💬 <b>Message</b> ›  {}</blockquote>"""
 
-    CAPTION = <b><a href="https://t.me/Moviesda_LinkZz"><b>🎬{file_name}</b></a>
+    CAPTION = '<b><a href="https://t.me/Moviesda_LinkZz">🎬{file_name}</a></b>'
     
 <b><b>╭━━━〔 ✨ ᴊᴏɪɴ ᴜs ✨ 〕━━━╮</b>
 <b>┃</b> 🌟 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a>
