@@ -31,7 +31,7 @@ id_pattern = re.compile(r'^.\d+$')
 SESSION = environ.get('SESSION', 'TechVJBot')
 API_ID = int(environ.get('API_ID', '21757905'))
 API_HASH = environ.get('API_HASH', '5631e91f55477ccbe38e373643dd11ae')
-BOT_TOKEN = environ.get('BOT_TOKEN', "8416114499:AAHjGStRvjUVVgmNhzLwQxJbBlwZLpZhZo8")
+BOT_TOKEN = environ.get('BOT_TOKEN', "8524551620:AAG3udoB72RypbfLx3CGc7o6KSoRZw9-qko")
 
 
 # This Pictures Is For Start Message Picture, You Can Add Multiple By Giving One Space Between Each.
@@ -51,14 +51,14 @@ AUTH_USERS = (auth_users + ADMINS) if auth_users else []
 LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1002633593906'))
 
 # This Is File Channel Where You Upload Your File Then Bot Automatically Save It In Database 
-FILE_CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('FILE_CHANNELS', '-1003624904587 -1002698407298 -1002752247351').split()]  # For Multiple Id Use One Space Between Each.
+FILE_CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('FILE_CHANNELS', '-1003373261624').split()]  # For Multiple Id Use One Space Between Each.
 
 # This Is Your Bot Support Group Id , Here Bot Will Not Give File Because This Is Support Group.
 support_chat_id = environ.get('SUPPORT_CHAT_ID', '8865443983')
 SUPPORT_CHAT_ID = int(support_chat_id) if support_chat_id and id_pattern.search(support_chat_id) else None
 
 # This Channel Is For /batch command file store.
-FILE_STORE_CHANNEL = [int(ch) for ch in (environ.get('FILE_STORE_CHANNEL', '-1003624904587 -1002698407298 -1002752247351')).split()]  # For Multiple Id Use One Space Between Each.
+FILE_STORE_CHANNEL = [int(ch) for ch in (environ.get('FILE_STORE_CHANNEL', '-1003373261624')).split()]  # For Multiple Id Use One Space Between Each.
 
 # This Channel Is For Delete Index File, Forward Your File In This Channel Which You Want To Delete Then Bot Automatically Delete That File From Database.
 DELETE_CHANNELS = [int(dch) if id_pattern.search(dch) else dch for dch in environ.get('DELETE_CHANNELS', '-1002352102532').split()]  # For Multiple Id Use One Space Between Each.
@@ -99,7 +99,7 @@ PUBLIC_FILE_CHANNEL = environ.get('PUBLIC_FILE_CHANNEL', '-1006090906142') # Pub
 
 # Links
 FILE_PREFIX = environ.get('FILE_PREFIX', '@Moviesda_LinkZz ')
-GROUP_LINK = environ.get('GROUP_LINK', 'https://t.me/Moviesda_search_group_HD')
+GROUP_LINK = environ.get('GROUP_LINK', 'https://t.me/Moviesda_search_group_HQ')
 UPDATES_CHANNEL_LINK = environ.get('UPDATES_CHANNEL_LINK', 'https://t.me/+-quOgWE6rx01NWE1')
 SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/+BZC7rsxopU85MzBl') # Support Chat Link Without https:// or @
 OWNER_LINK = environ.get('OWNER_LINK', 'https://t.me/MoviesdaXAdminBot')
