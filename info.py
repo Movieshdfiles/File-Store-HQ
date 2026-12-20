@@ -35,7 +35,7 @@ BOT_TOKEN = environ.get('BOT_TOKEN', "8416114499:AAHjGStRvjUVVgmNhzLwQxJbBlwZLpZ
 
 
 # This Pictures Is For Start Message Picture, You Can Add Multiple By Giving One Space Between Each.
-START_PICTURES = (environ.get('START_PICTURES', 'https://i.ibb.co/dJ0gpJf1/photo-2025-06-16-12-07-05-7516517596376596504.jpg')).split()
+START_PICTURES = (environ.get('START_PICTURES', 'https://files.catbox.moe/dxe65o.jpg https://files.catbox.moe/lzx0e8.jpg https://files.catbox.moe/5xrc8u.jpg')).split()
 
 
 # Admins & Users
@@ -51,33 +51,33 @@ AUTH_USERS = (auth_users + ADMINS) if auth_users else []
 LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1002633593906'))
 
 # This Is File Channel Where You Upload Your File Then Bot Automatically Save It In Database 
-FILE_CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('FILE_CHANNELS', '-1003624904587').split()]  # For Multiple Id Use One Space Between Each.
+FILE_CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('FILE_CHANNELS', '-1003624904587 -1002698407298 -1002752247351').split()]  # For Multiple Id Use One Space Between Each.
 
 # This Is Your Bot Support Group Id , Here Bot Will Not Give File Because This Is Support Group.
 support_chat_id = environ.get('SUPPORT_CHAT_ID', '8865443983')
 SUPPORT_CHAT_ID = int(support_chat_id) if support_chat_id and id_pattern.search(support_chat_id) else None
 
 # This Channel Is For /batch command file store.
-FILE_STORE_CHANNEL = [int(ch) for ch in (environ.get('FILE_STORE_CHANNEL', '-1003624904587')).split()]  # For Multiple Id Use One Space Between Each.
+FILE_STORE_CHANNEL = [int(ch) for ch in (environ.get('FILE_STORE_CHANNEL', '-1003624904587 -1002698407298 -1002752247351')).split()]  # For Multiple Id Use One Space Between Each.
 
 # This Channel Is For Delete Index File, Forward Your File In This Channel Which You Want To Delete Then Bot Automatically Delete That File From Database.
-DELETE_CHANNELS = [int(dch) if id_pattern.search(dch) else dch for dch in environ.get('DELETE_CHANNELS', '0').split()]  # For Multiple Id Use One Space Between Each.
+DELETE_CHANNELS = [int(dch) if id_pattern.search(dch) else dch for dch in environ.get('DELETE_CHANNELS', '-1002352102532').split()]  # For Multiple Id Use One Space Between Each.
 
 
 # MongoDB information
 DATABASE_NAME = environ.get('DATABASE_NAME', "Cluster0")
-COLLECTION_NAME = environ.get('COLLECTION_NAME', 'vjcollection')
+COLLECTION_NAME = environ.get('COLLECTION_NAME', 'Moviesdacollection')
 
 # New data moves on to the next database once the current one has used this many MB (MongoDB free tier = 512 MB).
 DB_LIMIT_MB = float(environ.get('DB_LIMIT_MB', '450'))
 
 # Premium (paid plans) and Referral (free premium for inviting users) work separately
-PREMIUM_MODE = _flag('PREMIUM_MODE', False)
+PREMIUM_MODE = _flag('PREMIUM_MODE', True)
 REFERRAL_MODE = _flag('REFERRAL_MODE', False)
 
 REFERRAL_COUNT = int(environ.get('REFERRAL_COUNT', '20'))  # invites needed for the reward
 REFERRAL_PREMIUM_TIME = environ.get('REFERRAL_PREMIUM_TIME', '1month')  # reward: 1day, 1month ...
-PAYMENT_QR = environ.get('PAYMENT_QR', 'https://graph.org/file/ce1723991756e48c35aa1.jpg') # payment code picture url.
+PAYMENT_QR = environ.get('PAYMENT_QR', '') # payment code picture url.
 PAYMENT_TEXT = environ.get('PAYMENT_TEXT', """<b>💎 PREMIUM PLANS</b>
 
 <blockquote>🗓 1 week — ₹30
@@ -94,33 +94,33 @@ PAYMENT_TEXT = environ.get('PAYMENT_TEXT', """<b>💎 PREMIUM PLANS</b>
 
 # Clone Information : If Clone Mode Is True Then Bot Clone Other Bots.
 CLONE_MODE = _flag('CLONE_MODE', True) # Set True or False
-PUBLIC_FILE_CHANNEL = environ.get('PUBLIC_FILE_CHANNEL', '-1003624904587') # Public Channel Username Without @ or without https://t.me/ and only the MAIN bot must be admin (clone bots need not be).
+PUBLIC_FILE_CHANNEL = environ.get('PUBLIC_FILE_CHANNEL', '-1006090906142') # Public Channel Username Without @ or without https://t.me/ and only the MAIN bot must be admin (clone bots need not be).
 
 
 # Links
-FILE_PREFIX = environ.get('FILE_PREFIX', '')
+FILE_PREFIX = environ.get('FILE_PREFIX', '@Moviesda_LinkZz ')
 GROUP_LINK = environ.get('GROUP_LINK', 'https://t.me/Moviesda_search_group_HD')
 UPDATES_CHANNEL_LINK = environ.get('UPDATES_CHANNEL_LINK', 'https://t.me/+-quOgWE6rx01NWE1')
 SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/+BZC7rsxopU85MzBl') # Support Chat Link Without https:// or @
-OWNER_LINK = environ.get('OWNER_LINK', 'https://t.me/Blackrover03')
+OWNER_LINK = environ.get('OWNER_LINK', 'https://t.me/MoviesdaXAdminBot')
 
 # True Or False
-AI_SPELL_CHECK = _flag('AI_SPELL_CHECK', False)
+AI_SPELL_CHECK = _flag('AI_SPELL_CHECK', True)
 PM_SEARCH = _flag('PM_SEARCH', True)
 RESULT_BUTTONS = _flag('RESULT_BUTTONS', True)
 USE_10_BUTTONS = _flag('USE_10_BUTTONS', True)
-SHOW_TUTORIAL_BUTTON = _flag('SHOW_TUTORIAL_BUTTON', False)
+SHOW_TUTORIAL_BUTTON = _flag('SHOW_TUTORIAL_BUTTON', True)
 TMDB = _flag('TMDB')
 TMDB_API_KEY = environ.get('TMDB_API_KEY', '').strip()
 AUTO_FILTER = _flag('AUTO_FILTER', True)
-AUTO_DELETE = _flag('AUTO_DELETE', False)
+AUTO_DELETE = _flag('AUTO_DELETE', True)
 LONG_TMDB_DESCRIPTION = _flag("LONG_TMDB_DESCRIPTION")
-SPELL_CHECK_REPLY = _flag("SPELL_CHECK_REPLY", False)
-WELCOME_NEW_USERS = _flag('WELCOME_NEW_USERS', False)
+SPELL_CHECK_REPLY = _flag("SPELL_CHECK_REPLY", True)
+WELCOME_NEW_USERS = _flag('WELCOME_NEW_USERS', True)
 PROTECT_CONTENT = _flag('PROTECT_CONTENT', False)
-PUBLIC_FILE_STORE = _flag('PUBLIC_FILE_STORE', False)
-NO_RESULTS_MSG = _flag("NO_RESULTS_MSG", False)
-USE_CAPTION_FILTER = _flag('USE_CAPTION_FILTER', False)
+PUBLIC_FILE_STORE = _flag('PUBLIC_FILE_STORE', True)
+NO_RESULTS_MSG = _flag("NO_RESULTS_MSG", True)
+USE_CAPTION_FILTER = _flag('USE_CAPTION_FILTER', True)
 
 
 # Token Verification Info :
@@ -129,16 +129,16 @@ VERIFY_SHORTLINK_URL = environ.get('VERIFY_SHORTLINK_URL', 'arolinks.com')
 VERIFY_SHORTLINK_API = environ.get('VERIFY_SHORTLINK_API', '6d26f83c2a0277380a91c8c2a9c6ea67bcdec0a6')
 VERIFY_TUTORIAL = environ.get('VERIFY_TUTORIAL', 'https://t.me/how_to_download_moviesda/75')
 
-# How long one verification lasts: 30min, 10hour, 1day ...
+# How long one verification lasts: 30min, 30min, 30min ...
 def _duration(name, default):
     text = environ.get(name, default).lower().replace(' ', '')
     match = re.fullmatch(r'(\d+)(min|m|hours?|h|days?|d)', text)
     if not match or not int(match[1]):
         raise SystemExit(f"{name} must look like 30min, 10hour or 1day, not {text!r}")
-    return int(match[1]) * {'m': 60, 'h': 3600, 'd': 86400}[match[2][0]]
+    return int(match[1]) * {'m': 60, 'h': 60, 'd': 60}[match[2][0]]
 
 
-VERIFY_TIME = _duration('VERIFY_TIME', '24hour')  # in seconds
+VERIFY_TIME = _duration('VERIFY_TIME', '30Min')  # in seconds
 
 
 # Shortlink Info
@@ -150,7 +150,7 @@ SHORTLINK_TUTORIAL = environ.get('SHORTLINK_TUTORIAL', 'https://t.me/how_to_down
 
 # Others
 CACHE_TIME = int(environ.get('CACHE_TIME', 1800))
-BUTTONS_PER_PAGE = environ.get("BUTTONS_PER_PAGE", "5")
+BUTTONS_PER_PAGE = environ.get("BUTTONS_PER_PAGE", "100")
 PORT = int(environ.get("PORT", "8080"))
 BUTTON_ALERT_TEXT = environ.get('BUTTON_ALERT_TEXT', 'Hello My Dear Friends ❤️')
 CUSTOM_FILE_CAPTION = environ.get("CUSTOM_FILE_CAPTION", f"{script.CAPTION}")
@@ -186,8 +186,8 @@ else:
 STREAM_URL = (environ.get("STREAM_URL") or environ.get("RENDER_EXTERNAL_URL") or environ.get("KOYEB_PUBLIC_DOMAIN") or "").strip()
 # Links are built as f"{STREAM_URL}watch/..." so it needs a scheme and a trailing slash.
 if STREAM_URL:
-    if not STREAM_URL.startswith(("http://", "https://")):
-        STREAM_URL = "https://" + STREAM_URL
+    if not STREAM_URL.startswith(("https://domestic-jeanelle-rcinemass-91d2c2b4.cloud.mistral.run/", "https://domestic-jeanelle-rcinemass-91d2c2b4.cloud.mistral.run/")):
+        STREAM_URL = "https://domestic-jeanelle-rcinemass-91d2c2b4.cloud.mistral.run/" + STREAM_URL
     STREAM_URL = STREAM_URL.rstrip("/") + "/"
 
 
