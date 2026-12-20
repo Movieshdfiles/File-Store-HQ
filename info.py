@@ -105,7 +105,7 @@ SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/+BZC7rsxopU85MzBl') # S
 OWNER_LINK = environ.get('OWNER_LINK', 'https://t.me/MoviesdaXAdminBot')
 
 # True Or False
-AI_SPELL_CHECK = _flag('AI_SPELL_CHECK', True)
+AI_SPELL_CHECK = _flag('AI_SPELL_CHECK', False)
 PM_SEARCH = _flag('PM_SEARCH', True)
 RESULT_BUTTONS = _flag('RESULT_BUTTONS', True)
 USE_10_BUTTONS = _flag('USE_10_BUTTONS', True)
