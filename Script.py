@@ -153,7 +153,7 @@ Did you mean one of these? 👇"""
 💬 <b>Message</b> ›  {}</blockquote>"""
 
     CAPTION = """ <b><a href="https://t.me/Moviesda_LinkZz">🎬 {file_name}</a></b> 
-    💾 <code>{file_size}</code>
+<b>💾 <code>{file_size}</code></b> 
 
 <b>╭━━━〔 ✨ ᴊᴏɪɴ ᴜs ✨ 〕━━━╮ 
    ┃ 🌟 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a> 
@@ -162,7 +162,7 @@ Did you mean one of these? 👇"""
    ┃ 🔎 <a href="https://t.me/Moviesda_search_group_HD">Movie Requests Group</a> 
    ╰━━━〔 💫 ᴊᴏɪɴ ᴜs 💫 〕━━━╯</b>
 
-❤️‍🩹 𝖩𝗈𝗂𝗇 ➥ 「 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a> 」 """
+<b>❤️‍🩹 𝖩𝗈𝗂𝗇 ➥ 「 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a> 」</b> """
 
 
     TMDB_TEMPLATE_TXT = """<b>🔎 Results for {qurey}</b>
