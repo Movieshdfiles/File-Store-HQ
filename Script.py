@@ -161,7 +161,7 @@ Did you mean one of these? 👇"""
 <b>┃</b> 🔎 <a href="https://t.me/Moviesda_search_group_HD">@Movie Requests Group</a>
 <b>╰━━━〔 💫 ᴊᴏɪɴ ᴜs 💫 〕━━━╯</b></b>
 
-<b>🚀 Join Now ➜ <a href="https://t.me/Moviesda_LinkZz">Moviesda_LinkZz</a> ❤️</b></b>"""
+<b>🚀 Join Now ➜ <a href="https://t.me/Moviesda_LinkZz">Moviesda_LinkZz</a> ❤️</b></b>"
 
     TMDB_TEMPLATE_TXT = """<b>🔎 Results for {qurey}</b>
 
