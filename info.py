@@ -186,8 +186,8 @@ else:
 STREAM_URL = (environ.get("STREAM_URL") or environ.get("RENDER_EXTERNAL_URL") or environ.get("KOYEB_PUBLIC_DOMAIN") or "").strip()
 # Links are built as f"{STREAM_URL}watch/..." so it needs a scheme and a trailing slash.
 if STREAM_URL:
-    if not STREAM_URL.startswith(("https://domestic-jeanelle-rcinemass-91d2c2b4.cloud.mistral.run/", "https://domestic-jeanelle-rcinemass-91d2c2b4.cloud.mistral.run/")):
-        STREAM_URL = "https://domestic-jeanelle-rcinemass-91d2c2b4.cloud.mistral.run/" + STREAM_URL
+    if not STREAM_URL.startswith(("", "")):
+        STREAM_URL = "" + STREAM_URL
     STREAM_URL = STREAM_URL.rstrip("/") + "/"
 
 
