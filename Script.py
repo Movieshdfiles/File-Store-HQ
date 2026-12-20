@@ -162,7 +162,7 @@ Did you mean one of these? 👇"""
    ┃ 🔎 <a href="https://t.me/Moviesda_search_group_HD">Movie Requests Group</a> 
    ╰━━━〔 💫 ᴊᴏɪɴ ᴜs 💫 〕━━━╯</b>
 
-<b>❤️‍🩹 𝖩𝗈𝗂𝗇 ➥ 「 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a> 」</b> """
+❤️‍🩹 𝖩𝗈𝗂𝗇 ➥ 「 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a> 」 """
 
 
     TMDB_TEMPLATE_TXT = """<b>🔎 Results for {qurey}</b>
